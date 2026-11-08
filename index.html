@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="BlogSpace — a student-built blog application demo."
+  >
+
+  <title>BlogSpace | Home</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">BlogSpace</a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="login.html">Login</a>
+      <a class="button" href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">LEARN · WRITE · SHARE</p>
+
+        <h1>A space for ideas<br>worth sharing.</h1>
+
+        <p>
+          Explore stories about coding, learning, and everyday
+          discoveries—or start writing your own.
+        </p>
+
+        <a class="button" href="create-blog.html">
+          Write a blog
+        </a>
+      </div>
+    </section>
+
+    <section class="posts-section">
+      <div class="container">
+        <h2>Latest posts</h2>
+
+        <form id="search-form" role="search">
+          <label for="search-input">Search blog posts</label>
+
+          <div class="search-controls">
+            <input
+              id="search-input"
+              name="search"
+              type="search"
+              placeholder="Search by title or topic"
+            >
+
+            <button type="submit">Search</button>
+          </div>
+        </form>
+
+        <p id="search-message" role="status"></p>
+
+        <div id="post-list" class="post-grid">
+          <article class="post-card">
+            <span class="category">Web Development</span>
+            <h3>What I learned from my first website</h3>
+
+            <p class="post-meta">
+              By Demo Author ·
+              <time datetime="2026-11-08">8 November 2026</time>
+            </p>
+
+            <p>
+              Building a first website introduces page structure,
+              styling, and the importance of testing small changes.
+            </p>
+
+            <details>
+              <summary>Read full post</summary>
+
+              <p>
+                HTML gives a page its structure, while CSS controls
+                its appearance. Starting with a simple page makes
+                it easier to understand how they work together.
+              </p>
+
+              <p>
+                Testing the layout on a narrow screen helps reveal
+                problems that are easy to miss on a desktop.
+              </p>
+            </details>
+          </article>
+
+          <article class="post-card">
+            <span class="category">JavaScript</span>
+            <h3>Understanding click events</h3>
+
+            <p class="post-meta">
+              By Demo Author ·
+              <time datetime="2026-11-07">7 November 2026</time>
+            </p>
+
+            <p>
+              Events let a webpage respond when someone clicks
+              a button, types into a field, or submits a form.
+            </p>
+
+            <details>
+              <summary>Read full post</summary>
+
+              <p>
+                An event listener connects an action to a function.
+                For example, a click listener can run a function
+                that updates text on the page.
+              </p>
+
+              <p>
+                Clear variable names make it easier to understand
+                which element a listener belongs to.
+              </p>
+            </details>
+          </article>
+
+          <article class="post-card">
+            <span class="category">Learning</span>
+            <h3>Making progress with small projects</h3>
+
+            <p class="post-meta">
+              By Demo Author ·
+              <time datetime="2026-11-06">6 November 2026</time>
+            </p>
+
+            <p>
+              Small projects offer a manageable way to practise
+              new concepts and learn from mistakes.
+            </p>
+
+            <details>
+              <summary>Read full post</summary>
+
+              <p>
+                Choose one feature, build it, and test it before
+                moving on. This makes problems easier to locate.
+              </p>
+
+              <p>
+                Write down what you learned and what you would
+                improve. Those notes can guide your next project.
+              </p>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>BlogSpace · Student frontend project · Sample articles</p>
+  </footer>
+</body>
+</html>

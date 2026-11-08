@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Create Blog | BlogSpace</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">BlogSpace</a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="create-blog.html" aria-current="page">Create Blog</a>
+    </nav>
+  </header>
+
+  <main class="editor-page">
+    <section class="editor-card" aria-labelledby="editor-heading">
+      <p class="eyebrow">SHARE AN IDEA</p>
+      <h1 id="editor-heading">Write a blog post</h1>
+
+      <p id="editor-help">
+        Demo posts are saved in this browser only.
+        Use sample content without private information.
+      </p>
+
+      <form id="create-post-form" aria-describedby="editor-help">
+        <div class="form-field">
+          <label for="post-title">Title</label>
+          <input
+            id="post-title"
+            type="text"
+            maxlength="120"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="post-category">Category</label>
+          <select id="post-category" required>
+            <option value="">Choose a category</option>
+            <option value="Web Development">Web Development</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="Learning">Learning</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="post-content">Your post</label>
+          <textarea
+            id="post-content"
+            rows="10"
+            maxlength="10000"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit">Save demo post</button>
+        <a class="cancel-link" href="dashboard.html">Cancel</a>
+
+        <p id="editor-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>BlogSpace · Student frontend project</p>
+  </footer>
+</body>
+</html>
