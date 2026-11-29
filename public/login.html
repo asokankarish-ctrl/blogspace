@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login | BlogSpace</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">BlogSpace</a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="login.html" aria-current="page">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <section class="auth-card" aria-labelledby="login-heading">
+      <p class="eyebrow">WELCOME BACK</p>
+      <h1 id="login-heading">Log in to BlogSpace</h1>
+
+      <p id="login-help">Use the account you registered during this server session. Restarting the server clears accounts.</p>
+
+      <form id="login-form" aria-describedby="login-help">
+        <div class="form-field">
+          <label for="login-email">Demo email</label>
+          <input
+            id="login-email"
+            type="email"
+            placeholder="student@example.com"
+            autocomplete="off"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="login-password">Sample password</label>
+          <input
+            id="login-password"
+            type="password"
+            autocomplete="off"
+            minlength="8"
+            required
+          >
+        </div>
+
+        <button type="submit">Log in</button>
+      <p id="login-message" role="status"></p>
+      </form>
+
+      <p>
+        Want to try registration?
+        <a href="register.html">View the Register page</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>BlogSpace · Student frontend project</p>
+  </footer>
+</body>
+</html>

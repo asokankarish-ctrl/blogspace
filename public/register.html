@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Register | BlogSpace</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">BlogSpace</a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="login.html">Login</a>
+      <a href="register.html" aria-current="page">Register</a>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <section class="auth-card" aria-labelledby="register-heading">
+      <p class="eyebrow">JOIN THE CONVERSATION</p>
+      <h1 id="register-heading">Create an account</h1>
+
+      <p id="register-help">
+        Learning demo: details are sent to our server. Passwords are hashed.
+        Accounts reset when the server restarts. Use fictional details and a test password.
+      </p>
+
+      <form id="register-form" aria-describedby="register-help">
+        <div class="form-field">
+          <label for="full-name">Full name</label>
+          <input
+            id="full-name"
+            type="text"
+            autocomplete="name"
+            maxlength="100"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="register-email">Email</label>
+          <input
+            id="register-email"
+            type="email"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="register-password">Sample password</label>
+          <input
+            id="register-password"
+            type="password"
+            autocomplete="new-password"
+            minlength="8"
+            aria-describedby="password-help"
+            required
+          >
+          <small id="password-help">
+            Use at least 8 characters for this demo.
+          </small>
+        </div>
+
+        <div class="form-field">
+          <label for="confirm-password">Confirm sample password</label>
+          <input
+            id="confirm-password"
+            type="password"
+            autocomplete="new-password"
+            minlength="8"
+            required
+          >
+        </div>
+
+        <button type="submit">Create account</button>
+        <p id="register-message" role="status"></p>
+      </form>
+
+      <p>
+        Already exploring the demo?
+        <a href="login.html">Go to Login</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>BlogSpace · Student full-stack learning project</p>
+  </footer>
+</body>
+</html>
